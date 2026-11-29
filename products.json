@@ -78,7 +78,7 @@
     "year": null,
     "price": 219,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJJ81.jpg",
     "id": 6
@@ -176,7 +176,7 @@
     "year": null,
     "price": 219,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJJ99.jpg",
     "id": 13
@@ -358,7 +358,7 @@
     "year": null,
     "price": 179,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJJ83.jpg",
     "id": 26
@@ -512,7 +512,7 @@
     "year": null,
     "price": 167,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKX85.jpg",
     "id": 37
@@ -638,7 +638,7 @@
     "year": null,
     "price": 229,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK97.jpg",
     "id": 46
@@ -680,7 +680,7 @@
     "year": null,
     "price": 199,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK08.jpg",
     "id": 49
@@ -694,7 +694,7 @@
     "year": null,
     "price": 199,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK94.jpg",
     "id": 50
@@ -778,7 +778,7 @@
     "year": null,
     "price": 229,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK97.jpg",
     "id": 56
@@ -862,7 +862,7 @@
     "year": null,
     "price": 167,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK98.jpg",
     "id": 62
@@ -890,7 +890,7 @@
     "year": null,
     "price": 239,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK19.jpg",
     "id": 64
@@ -932,7 +932,7 @@
     "year": null,
     "price": 229,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JBB79.jpg",
     "id": 67
@@ -1296,7 +1296,7 @@
     "year": null,
     "price": 209,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJH73.jpg",
     "id": 93
@@ -1310,7 +1310,7 @@
     "year": null,
     "price": 229,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJK53.jpg",
     "id": 94
@@ -1394,7 +1394,7 @@
     "year": null,
     "price": 229,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJH63.jpg",
     "id": 100
@@ -1408,7 +1408,7 @@
     "year": null,
     "price": 229,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJH63.jpg",
     "id": 101
@@ -1716,7 +1716,7 @@
     "year": null,
     "price": 549,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JHW99.jpg",
     "id": 123
@@ -1758,7 +1758,7 @@
     "year": null,
     "price": 549,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JHW98.jpg",
     "id": 126
@@ -2024,7 +2024,7 @@
     "year": null,
     "price": 399,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKX02.jpg",
     "id": 145
@@ -2038,7 +2038,7 @@
     "year": null,
     "price": 399,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKX04.jpg",
     "id": 146
@@ -2276,7 +2276,7 @@
     "year": null,
     "price": 299,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJM12.jpg",
     "id": 163
@@ -2290,7 +2290,7 @@
     "year": null,
     "price": 299,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JJM12.jpg",
     "id": 164
