@@ -1856,7 +1856,7 @@
     "year": null,
     "price": 899,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKF34.jpg",
     "id": 133
@@ -1884,7 +1884,7 @@
     "year": null,
     "price": 899,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKF05.jpg",
     "id": 135
@@ -3284,7 +3284,7 @@
     "year": 2026,
     "price": 219,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JNK52.jpg",
     "id": 235
@@ -3326,7 +3326,7 @@
     "year": 2026,
     "price": 219,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JNK52.jpg",
     "id": 238
@@ -3746,7 +3746,7 @@
     "year": null,
     "price": 599,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKH44.jpg",
     "id": 268
@@ -3844,7 +3844,7 @@
     "year": null,
     "price": 599,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKH53.jpg",
     "id": 275
