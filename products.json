@@ -1898,7 +1898,7 @@
     "year": null,
     "price": 899,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKF05.jpg",
     "id": 136
@@ -4124,7 +4124,7 @@
     "year": null,
     "price": 1199,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/TPLMP400Y.jpg",
     "id": 295
