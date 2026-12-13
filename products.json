@@ -1800,7 +1800,7 @@
     "year": null,
     "price": 899,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKF37.jpg",
     "id": 129
@@ -1912,7 +1912,7 @@
     "year": null,
     "price": 799,
     "original_price": null,
-    "status": "Available",
+    "status": "SOLD",
     "type": "single",
     "image": "images/JKF04.jpg",
     "id": 137
